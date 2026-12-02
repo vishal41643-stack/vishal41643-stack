@@ -3,7 +3,7 @@
 <div align="center">
   
 # ✨ Hey there! I'm Vishal Yadav ✨  
-### 🚀 *Full Stack Developer | Open Source Contributor | Tech Enthusiast | AI Agent Automation*
+### 🚀 *Backend Developer | Full Stack Developer | Open Source Contributor | Tech Enthusiast | AI Agent Automation*
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22D3EE&width=500&lines=Welcome+to+my+digital+playground!;Crafting+code+with+passion...;Building+scalable+solutions;Always+learning+%26+growing;Open+Source+Enthusiast)](https://git.io/typing-svg)
 
