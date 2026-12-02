@@ -126,8 +126,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KhushalYadav535/KhushalYadav535/main/assets/footer.gif" width="100%">
 
-⭐️ From [KhushalYadav535](https://github.com/KhushalYadav535) with ❤️
+
 
 </div>
